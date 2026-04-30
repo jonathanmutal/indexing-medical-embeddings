@@ -15,19 +15,19 @@ The workflow has two main steps:
 .
 ├── requirements.txt
 ├── scripts/
-│   ├── bash/
-│   │   └── data/
-│   │       └── split_data.sh
-│   ├── python/
-│   │   ├── data/
-│   │   │   └── split_canonicals.py
-│   │   ├── retrieval/
-│   │   │   └── embeddings.py
-│   │   └── deploy/
-│   │       └── faiss_index.py
-│   └── slurm/
-│       └── retrieval/
-│           └── embeddings.slurm
+   ├── bash/
+   │   └── data/
+   │       └── split_data.sh
+   ├── python/
+   │   ├── data/
+   │   │   └── split_canonicals.py
+   │   ├── retrieval/
+   │   │   └── embeddings.py
+   │   └── deploy/
+   │       └── faiss_index.py
+   └── slurm/
+       └── retrieval/
+           └── embeddings.slurm
 ```
 
 ---
